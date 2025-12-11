@@ -1,4 +1,3 @@
-# Initialization
+# E-commerce Data Warehouse
 
-# updated on 2025-11-12 13:00:00
-# updated on 2025-11-21 12:58:00
+A dbt project modeling an e-commerce platform's core entities.
