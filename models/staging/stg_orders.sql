@@ -1,8 +1,13 @@
-# Initialization
-
-# updated on 2025-11-10 14:24:00
-# updated on 2025-11-12 11:00:00
-# updated on 2025-11-15 09:45:00
-# updated on 2025-11-17 10:28:00
-# updated on 2025-11-21 11:58:00
-# updated on 2025-11-28 14:41:00
+with source as (
+    select * from {{ source('raw', 'orders') }}
+),
+renamed as (
+    select
+        id as order_id,
+        user_id,
+        status,
+        amount,
+        created_at as order_date
+    from source
+)
+select * from renamed
